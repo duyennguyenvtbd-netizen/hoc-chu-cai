@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bé Học Chữ Cái Tiếng Việt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>bé học chữ cái</h1>
+        </header>
+
+        <main>
+            <section id="phat-am">
+                <h2>1. học phát âm cùng cô giáo ai</h2>
+                <div class="char-display" id="current-char">a</div>
+                <button onclick="playSample()" class="btn-play">nghe cô đọc</button>
+                <button id="record-btn" class="btn-record">bấm để nói</button>
+                <p id="feedback" class="feedback-text">con thử nói đi nào!</p>
+            </section>
+
+            <section id="tro-choi">
+                <h2>2. bé tìm chữ còn thiếu</h2>
+                <div class="game-box">
+                    <p class="word-missing">c_n mèo</p>
+                    <div class="options">
+                        <button onclick="checkGame('o')">o</button>
+                        <button onclick="checkGame('a')">a</button>
+                        <button onclick="checkGame('e')">e</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
